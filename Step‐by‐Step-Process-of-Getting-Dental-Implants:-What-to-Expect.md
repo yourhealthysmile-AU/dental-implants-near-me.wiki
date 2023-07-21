@@ -8,7 +8,7 @@ The first step in the dental implant journey is the initial consultation with a 
 
 The dentist will also discuss your dental history, lifestyle habits, and any specific concerns you may have. This consultation serves as an opportunity for you to ask questions, and for the dentist to determine if you are a suitable candidate for dental implants.
 
-## H2: Treatment Planning
+## Treatment Planning
 
 After a comprehensive examination, the dental implant specialist will develop a personalised treatment plan based on your unique needs. The plan outlines the number of implants required, the implant type, and the anticipated timeline for the entire procedure.
 
